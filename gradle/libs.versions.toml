@@ -10,26 +10,26 @@ errorprone = { id = "net.ltgt.errorprone", version.ref = "errorprone-plugin" }
 
 [versions]
 
-spring-boot-version = "4.1.2"
+spring-boot-version = "4.2.0"
 spring-dependency-version = "1.1.7"
 lombok-plugin = "9.8.3"
 versions-plugin = "0.67.0"
 shadow-plugin = "9.6.1"
-spotless-plugin = "8.11.0"
+spotless-plugin = "8.12.0"
 errorprone-plugin = "5.2.0"
 
-commons-lang3 = "3.21.0"
+commons-lang3 = "3.22.0"
 junit-bom = "6.1.3"
 
 jackson-databind-nullable = "0.2.13"
-springdoc-openapi-ui = "3.2.0"
+springdoc-openapi-ui = "3.2.1"
 
 datafaker = "2.7.0"
-instancio-junit = "6.2.1"
-jsonunit-assertj = "6.4.0"
+instancio-junit = "6.2.2"
+jsonunit-assertj = "6.4.1"
 mapstruct = "1.7.0.Beta2"
 h2 = "2.5.252"
-errorprone = "2.52.0"
+errorprone = "2.53.0"
 
 [libraries]
 
